@@ -1,0 +1,4 @@
+# x, y, textura, nome
+5.5, 3.5, arvore_transparente.png, arvore
+27, 9, C1.png, cobra
+

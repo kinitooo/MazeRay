@@ -1,0 +1,5 @@
+# nome_do_item, tecla_ativacao, alvo_tipo, alvo_cordenada, animaçao
+moeda, e,none.png
+chave, e, bloco, 4, 5, none.png
+martelo, e, bloco, 2, 8, none.png
+arma, f, entidade, 27, 9, none.png

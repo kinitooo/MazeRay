@@ -1,0 +1,37 @@
+{
+    "#": {
+        "tipo": "parede",
+        "textura": "parede_pedra.png",
+        "luminosidade": 1.0
+    },
+    "1": {
+        "tipo": "parede",
+        "textura": "arvore_transparente.png",
+        "luminosidade": 5.0
+    },
+    "3": {
+          "tipo": "parede",
+          "textura": "porta.png",
+          "luminosidade": 1.0
+    },
+    "2": {
+        "tipo": "parede",
+        "textura": "ferro_enferrujado.png",
+        "luminosidade": 1.0
+    },
+    "4": {
+        "tipo": "parede",
+        "textura": "chao_concreto.png",
+        "luminosidade": 1.0
+    },
+    "5":{
+       "tipo": "parede",
+       "textura": "nuven.png",
+       "luminosidade": 5.0
+    },
+    "6":{
+       "tipo": "parede",
+       "textura": "grama.png",
+       "luminosidade": 1.0
+    }
+}

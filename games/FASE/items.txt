@@ -1,0 +1,5 @@
+# x, y, textura, nome
+3.50, 2.50, chave.png, chave
+11.50, 6.50, moeda.png, moeda
+2.50, 11.50, arma.png, arma
+12.50, 6.50, martelo.png, martelo

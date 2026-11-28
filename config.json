@@ -1,0 +1,11 @@
+{
+    "window_width": 800,
+    "window_height": 600,
+    "clock": 60,
+    "render_scale": 1,
+    "mirror_floor": false,
+    "mouse_sensitivity": 0.003,
+    "arrows_turn": false,
+    "games_directory": "./games",
+    "start_game": ""
+}
